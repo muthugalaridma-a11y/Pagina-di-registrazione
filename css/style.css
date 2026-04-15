@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenitore principale */
+.form-container {
+    width: 100%;
+    max-width: 420px; /* più proporzionato */
+    margin: 60px auto;
+    padding: 30px 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Titolo */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 40px; /* più equilibrato */
+    color: #3700ff;
+}
+
+/* Gruppi input */
+.input-group {
+    margin-bottom: 18px;
+}
+
+/* Label */
+.input-group label {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+/* Input */
+.input-group input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px; /* ridotto per equilibrio */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+/* Focus */
+.input-group input:focus {
+    border-color: #2575fc;
+    outline: none;
+    box-shadow: 0 0 4px rgba(37, 117, 252, 0.3);
+}
+
+/* Bottone */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    background: #2575fc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1a5ed8;
+}
+
+/* Errori */
+.error-messages {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.error-messages p {
+    margin: 4px 0;
+}
+
+/* Responsive (telefono) */
+@media (max-width: 480px) {
+    .form-container {
+        margin: 30px 15px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
